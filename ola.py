@@ -3,4 +3,5 @@ nombre = "Italo"
 apellido = "Cenas"
 esverde = True
 
-print("Mi nombre es" + nombre + " " + apellido + " y tengo " + str(edad) + " años. Mi carro es de color verde: " + str(esverde))
+print(f"Mi nombre es {nombre} {apellido} y tengo {edad} años. Mi carro es de color verde: {esverde}")
+print(f"Hola {nombre}")
